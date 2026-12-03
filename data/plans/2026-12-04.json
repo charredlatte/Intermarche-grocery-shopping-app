@@ -1,0 +1,29 @@
+{
+  "weekOf": "2026-12-04",
+  "label": "Week of 4 December",
+  "store": "Intermarché Drive Méré",
+  "notes": [
+    "The week starts Friday 4 December. Five dinners, Friday to Tuesday, and five weekday lunches.",
+    "The fridge is nearly empty, so nothing is assumed to be in the kitchen. Strike off anything you already have."
+  ],
+  "stillOnHand": [],
+  "meals": [
+    { "id": "friday-breakfast", "day": "friday", "slot": "breakfast", "recipe": "sandwich-matin" },
+    { "id": "friday-lunch", "day": "friday", "slot": "lunch", "recipe": "ramen-froid-concombre" },
+    { "id": "friday-dinner", "day": "friday", "slot": "dinner", "recipe": "porc-soja-gingembre" },
+    { "id": "saturday-breakfast", "day": "saturday", "slot": "breakfast", "recipe": "sandwich-matin" },
+    { "id": "saturday-dinner", "day": "saturday", "slot": "dinner", "recipe": "nikujaga-poulet" },
+    { "id": "sunday-breakfast", "day": "sunday", "slot": "breakfast", "recipe": "sandwich-matin" },
+    { "id": "sunday-dinner", "day": "sunday", "slot": "dinner", "recipe": "dahl-lentilles-coco", "note": "The Sunday batch cook. Keep a portion for Monday's lunch." },
+    { "id": "monday-breakfast", "day": "monday", "slot": "breakfast", "recipe": "sandwich-matin" },
+    { "id": "monday-lunch", "day": "monday", "slot": "lunch", "recipe": "dahl-lentilles-coco", "leftovers": true, "from": "sunday-dinner", "minutesOverride": 5 },
+    { "id": "monday-dinner", "day": "monday", "slot": "dinner", "recipe": "pho-express-boeuf" },
+    { "id": "tuesday-breakfast", "day": "tuesday", "slot": "breakfast", "recipe": "sandwich-matin" },
+    { "id": "tuesday-lunch", "day": "tuesday", "slot": "lunch", "recipe": "onigirazu-mortadelle" },
+    { "id": "tuesday-dinner", "day": "tuesday", "slot": "dinner", "recipe": "gamja-jorim-oeuf" },
+    { "id": "wednesday-breakfast", "day": "wednesday", "slot": "breakfast", "recipe": "sandwich-matin" },
+    { "id": "wednesday-lunch", "day": "wednesday", "slot": "lunch", "recipe": "riz-saute-restes" },
+    { "id": "thursday-breakfast", "day": "thursday", "slot": "breakfast", "recipe": "sandwich-matin" },
+    { "id": "thursday-lunch", "day": "thursday", "slot": "lunch", "recipe": "salade-mache-oeuf" }
+  ]
+}
