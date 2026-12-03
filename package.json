@@ -7,6 +7,7 @@
   "scripts": {
     "parse": "node scripts/parse-invoices.mjs",
     "build:week": "node scripts/build-week.mjs",
+    "sync:artifact": "node scripts/sync-artifact.mjs",
     "catalogue:queue": "node scripts/catalogue-queue.mjs",
     "drive:list": "node scripts/drive-list.mjs",
     "test:page": "node scripts/build-week.mjs && node scripts/test-page.mjs"
