@@ -259,9 +259,9 @@
         "date": "2026-11-18"
       },
       {
-        "question": "Brussels sprouts are 'always welcome' and were never once bought in 23 orders. There is a dish for them now — did it get cooked, and should more follow?",
-        "answer": "No more Brussels sprouts.",
-        "date": "2026-12-19"
+        "on": "2026-12-19",
+        "q": "Brussels sprouts are 'always welcome' and were never once bought in 23 orders. There is a dish for them now — did it get cooked, and should more follow?",
+        "a": "No more Brussels sprouts."
       }
     ]
   }
