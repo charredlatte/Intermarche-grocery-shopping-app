@@ -1,61 +1,113 @@
 {
-  "generatedAt": "2026-10-01T15:19:50.117Z",
-  "ordersParsed": 25,
-  "averageBasket": 87.86,
+  "generatedAt": "2026-12-19T09:25:58.854Z",
+  "ordersParsed": 27,
+  "averageBasket": 87.77,
   "averageItemCount": 29,
   "staples": [
-    "Cuit sur place Baguette La Généreuse",
     "Jean Rozé, une marque Intermarché Chipolata supérieure aux herbes",
+    "Cuit sur place Baguette La Généreuse",
     "Le Choix du Primeur Poivron ROUGE",
     "Pâturages, une marque Intermarché Beurre moulé demi-sel",
-    "Le Choix du Primeur Poivrons VERTS",
-    "Look, une marque Intermarché Limonade aux arômes naturels d'agrumes"
+    "Le Choix du Primeur Oignons JAUNES",
+    "Le Choix du Primeur Poivrons VERTS"
   ],
   "byProtein": {
     "pork": {
-      "orders": 23,
-      "shareOfOrders": 0.92,
-      "purchases": 32,
-      "spend": 122.83
+      "orders": 25,
+      "shareOfOrders": 0.93,
+      "purchases": 34,
+      "spend": 131.12
+    },
+    "chicken": {
+      "orders": 16,
+      "shareOfOrders": 0.59,
+      "purchases": 26,
+      "spend": 165.36
     },
     "beef": {
       "orders": 14,
-      "shareOfOrders": 0.56,
+      "shareOfOrders": 0.52,
       "purchases": 14,
       "spend": 97.29
     },
     "charcuterie": {
       "orders": 14,
-      "shareOfOrders": 0.56,
+      "shareOfOrders": 0.52,
       "purchases": 16,
       "spend": 55.31
     },
-    "chicken": {
-      "orders": 14,
-      "shareOfOrders": 0.56,
-      "purchases": 23,
-      "spend": 138.66
-    },
     "eggs": {
       "orders": 10,
-      "shareOfOrders": 0.4,
+      "shareOfOrders": 0.37,
       "purchases": 11,
       "spend": 30.81
     },
     "turkey": {
-      "orders": 6,
-      "shareOfOrders": 0.24,
-      "purchases": 7,
-      "spend": 38.26
+      "orders": 7,
+      "shareOfOrders": 0.26,
+      "purchases": 8,
+      "spend": 42.1
     },
     "fish": {
       "orders": 2,
-      "shareOfOrders": 0.08,
+      "shareOfOrders": 0.07,
       "purchases": 2,
       "spend": 22.89
     }
   },
   "products": [
+    {
+      "name": "Jean Rozé, une marque Intermarché Chipolata supérieure aux herbes",
+      "packaging": "Les 6 pièces de 5...",
+      "timesOrdered": 18,
+      "totalQuantity": 18,
+      "unit": "unit",
+      "lastPrice": 3.3,
+      "lineTotals": [
+        3.55,
+        3.55,
+        3.55,
+        3.55,
+        3.55,
+        3.55,
+        3.55,
+        3.55,
+        3.55,
+        3.55,
+        3.55,
+        3.55,
+        3.55,
+        3.55,
+        3.3,
+        3.3,
+        3.3,
+        3.3
+      ],
+      "lastLineTotal": 3.3,
+      "typicalLineTotal": 3.55,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "926433152",
+        "276831991",
+        "543905473",
+        "207115061",
+        "773767057",
+        "517088600",
+        "716617122",
+        "714549480",
+        "176573740",
+        "039374711",
+        "741558701",
+        "246195976",
+        "959185275",
+        "863727172",
+        "145148438",
+        "362261931",
+        "877243131",
+        "807391752"
+      ]
+    },
     {
       "name": "Cuit sur place Baguette La Généreuse",
       "packaging": "la baguette cuiss...",
@@ -105,62 +157,12 @@
       ]
     },
     {
-      "name": "Jean Rozé, une marque Intermarché Chipolata supérieure aux herbes",
-      "packaging": "Les 6 pièces de 5...",
-      "timesOrdered": 17,
-      "totalQuantity": 17,
-      "unit": "unit",
-      "lastPrice": 3.3,
-      "lineTotals": [
-        3.55,
-        3.55,
-        3.55,
-        3.55,
-        3.55,
-        3.55,
-        3.55,
-        3.55,
-        3.55,
-        3.55,
-        3.55,
-        3.55,
-        3.55,
-        3.55,
-        3.3,
-        3.3,
-        3.3
-      ],
-      "lastLineTotal": 3.3,
-      "typicalLineTotal": 3.55,
-      "timesUnavailable": 0,
-      "nameTruncated": false,
-      "orders": [
-        "926433152",
-        "276831991",
-        "543905473",
-        "207115061",
-        "773767057",
-        "517088600",
-        "716617122",
-        "714549480",
-        "176573740",
-        "039374711",
-        "741558701",
-        "246195976",
-        "959185275",
-        "863727172",
-        "145148438",
-        "362261931",
-        "877243131"
-      ]
-    },
-    {
       "name": "Le Choix du Primeur Poivron ROUGE",
       "packaging": "en vrac - à partir de 200g (soit 1 poivron)",
-      "timesOrdered": 15,
-      "totalQuantity": 4.300000000000002,
+      "timesOrdered": 16,
+      "totalQuantity": 4.646000000000002,
       "unit": "kg",
-      "lastPrice": 4.99,
+      "lastPrice": 5.19,
       "lineTotals": [
         1.45,
         1.05,
@@ -176,10 +178,11 @@
         1.1,
         1,
         2,
-        1
+        1,
+        1.8
       ],
-      "lastLineTotal": 1,
-      "typicalLineTotal": 1.2,
+      "lastLineTotal": 1.8,
+      "typicalLineTotal": 1.32,
       "timesUnavailable": 0,
       "nameTruncated": false,
       "orders": [
@@ -197,7 +200,8 @@
         "145148438",
         "362261931",
         "819539390",
-        "880248879"
+        "880248879",
+        "807391752"
       ]
     },
     {
@@ -242,6 +246,50 @@
         "670411596",
         "091373279",
         "877243131"
+      ]
+    },
+    {
+      "name": "Le Choix du Primeur Oignons JAUNES",
+      "packaging": "en vrac - à partir de 150g environ (soit 1 oignon)",
+      "timesOrdered": 14,
+      "totalQuantity": 6.509,
+      "unit": "kg",
+      "lastPrice": 2.99,
+      "lineTotals": [
+        1.57,
+        1.22,
+        1.45,
+        1.17,
+        1.04,
+        1.61,
+        0.54,
+        1.61,
+        1.73,
+        1.85,
+        2.32,
+        1.3,
+        0.97,
+        0.7
+      ],
+      "lastLineTotal": 0.7,
+      "typicalLineTotal": 1.38,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "207115061",
+        "773767057",
+        "714549480",
+        "741558701",
+        "893661981",
+        "410699522",
+        "246195976",
+        "860136286",
+        "959185275",
+        "670411596",
+        "863727172",
+        "819539390",
+        "807391752",
+        "803518052"
       ]
     },
     {
@@ -329,46 +377,6 @@
       ]
     },
     {
-      "name": "Le Choix du Primeur Oignons JAUNES",
-      "packaging": "en vrac - à partir de 150g environ (soit 1 oignon)",
-      "timesOrdered": 12,
-      "totalQuantity": 5.95,
-      "unit": "kg",
-      "lastPrice": 2.89,
-      "lineTotals": [
-        1.57,
-        1.22,
-        1.45,
-        1.17,
-        1.04,
-        1.61,
-        0.54,
-        1.61,
-        1.73,
-        1.85,
-        2.32,
-        1.3
-      ],
-      "lastLineTotal": 1.3,
-      "typicalLineTotal": 1.51,
-      "timesUnavailable": 0,
-      "nameTruncated": false,
-      "orders": [
-        "207115061",
-        "773767057",
-        "714549480",
-        "741558701",
-        "893661981",
-        "410699522",
-        "246195976",
-        "860136286",
-        "959185275",
-        "670411596",
-        "863727172",
-        "819539390"
-      ]
-    },
-    {
       "name": "Jean Rozé, une marque Intermarché Viande hachée vrac pur BŒUF 5% MG",
       "packaging": "la barquette de 350 g",
       "timesOrdered": 12,
@@ -406,6 +414,45 @@
         "145148438",
         "362261931",
         "877243131"
+      ]
+    },
+    {
+      "name": "Le Choix du Primeur Concombre",
+      "packaging": "vendu à la pièce",
+      "timesOrdered": 12,
+      "totalQuantity": 16,
+      "unit": "unit",
+      "lastPrice": 1.45,
+      "lineTotals": [
+        2.69,
+        1.65,
+        1.09,
+        1.25,
+        2.8,
+        2.58,
+        2.18,
+        2.78,
+        1.19,
+        0.9,
+        1.45
+      ],
+      "lastLineTotal": 1.45,
+      "typicalLineTotal": 1.65,
+      "timesUnavailable": 1,
+      "nameTruncated": false,
+      "orders": [
+        "716617122",
+        "176573740",
+        "893661981",
+        "410699522",
+        "246195976",
+        "860136286",
+        "670411596",
+        "091373279",
+        "145148438",
+        "819539390",
+        "880248879",
+        "803518052"
       ]
     },
     {
@@ -517,43 +564,6 @@
         "670411596",
         "863727172",
         "091373279"
-      ]
-    },
-    {
-      "name": "Le Choix du Primeur Concombre",
-      "packaging": "vendu à la pièce",
-      "timesOrdered": 11,
-      "totalQuantity": 15,
-      "unit": "unit",
-      "lastPrice": 0.9,
-      "lineTotals": [
-        2.69,
-        1.65,
-        1.09,
-        1.25,
-        2.8,
-        2.58,
-        2.18,
-        2.78,
-        1.19,
-        0.9
-      ],
-      "lastLineTotal": 0.9,
-      "typicalLineTotal": 1.92,
-      "timesUnavailable": 1,
-      "nameTruncated": false,
-      "orders": [
-        "716617122",
-        "176573740",
-        "893661981",
-        "410699522",
-        "246195976",
-        "860136286",
-        "670411596",
-        "091373279",
-        "145148438",
-        "819539390",
-        "880248879"
       ]
     },
     {
@@ -700,6 +710,42 @@
       ]
     },
     {
+      "name": "Fermiers de Loué Aiguillettes de poulet jaune",
+      "packaging": "la barquette de 6 - 200 g",
+      "timesOrdered": 10,
+      "totalQuantity": 1.9960000000000002,
+      "unit": "kg",
+      "lastPrice": 30.55,
+      "lineTotals": [
+        7.59,
+        6.44,
+        6.54,
+        6.44,
+        5.81,
+        5.95,
+        5.73,
+        5.64,
+        6.66,
+        6.57
+      ],
+      "lastLineTotal": 6.57,
+      "typicalLineTotal": 6.44,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "773767057",
+        "246195976",
+        "860136286",
+        "860136286",
+        "959185275",
+        "959185275",
+        "863727172",
+        "863727172",
+        "091373279",
+        "803518052"
+      ]
+    },
+    {
       "name": "Le Choix du Primeur Poivrons JAUNES",
       "packaging": "en vrac - à partir de 200 gr (soit 1 poivron)",
       "timesOrdered": 9,
@@ -802,37 +848,37 @@
       ]
     },
     {
-      "name": "Fermiers de Loué Aiguillettes de poulet jaune",
-      "packaging": "la barquette de 6 - 200 g",
+      "name": "Le Choix du Primeur Brocolis",
+      "packaging": "en vrac - à partir de 500 gr (soit 1 bouquet)",
       "timesOrdered": 9,
-      "totalQuantity": 1.7810000000000001,
+      "totalQuantity": 5.6,
       "unit": "kg",
-      "lastPrice": 29.99,
+      "lastPrice": 4.99,
       "lineTotals": [
-        7.59,
-        6.44,
-        6.54,
-        6.44,
-        5.81,
-        5.95,
-        5.73,
-        5.64,
-        6.66
+        4.99,
+        2.2,
+        2.9,
+        3.29,
+        2.8,
+        2.45,
+        2.45,
+        2.7,
+        5.49
       ],
-      "lastLineTotal": 6.66,
-      "typicalLineTotal": 6.44,
+      "lastLineTotal": 5.49,
+      "typicalLineTotal": 2.8,
       "timesUnavailable": 0,
       "nameTruncated": false,
       "orders": [
-        "773767057",
-        "246195976",
+        "517088600",
+        "716617122",
+        "176573740",
+        "893661981",
+        "410699522",
         "860136286",
-        "860136286",
-        "959185275",
-        "959185275",
-        "863727172",
-        "863727172",
-        "091373279"
+        "145148438",
+        "819539390",
+        "803518052"
       ]
     },
     {
@@ -898,35 +944,33 @@
       ]
     },
     {
-      "name": "Le Choix du Primeur Brocolis",
-      "packaging": "en vrac - à partir de 500 gr (soit 1 bouquet)",
-      "timesOrdered": 8,
-      "totalQuantity": 4.5,
-      "unit": "kg",
-      "lastPrice": 5.99,
+      "name": "Chabrior, une marque Intermarché Pains à burgers Géant",
+      "packaging": "le paquet de 4 - ...",
+      "timesOrdered": 7,
+      "totalQuantity": 7,
+      "unit": "unit",
+      "lastPrice": 0.91,
       "lineTotals": [
-        4.99,
-        2.2,
-        2.9,
-        3.29,
-        2.8,
-        2.45,
-        2.45,
-        2.7
+        0.89,
+        0.89,
+        0.89,
+        0.87,
+        0.87,
+        0.87,
+        0.91
       ],
-      "lastLineTotal": 2.7,
-      "typicalLineTotal": 2.75,
+      "lastLineTotal": 0.91,
+      "typicalLineTotal": 0.89,
       "timesUnavailable": 0,
       "nameTruncated": false,
       "orders": [
-        "517088600",
+        "926433152",
+        "276831991",
+        "207115061",
         "716617122",
-        "176573740",
         "893661981",
-        "410699522",
-        "860136286",
-        "145148438",
-        "819539390"
+        "246195976",
+        "807391752"
       ]
     },
     {
@@ -1020,6 +1064,36 @@
       ]
     },
     {
+      "name": "Saint Eloi, une marque Intermarché Haricots rouges",
+      "packaging": "la boite de 500g net égoutté",
+      "timesOrdered": 7,
+      "totalQuantity": 14,
+      "unit": "unit",
+      "lastPrice": 1.39,
+      "lineTotals": [
+        2.74,
+        2.74,
+        1.68,
+        2.6,
+        3.36,
+        1.37,
+        1.39
+      ],
+      "lastLineTotal": 1.39,
+      "typicalLineTotal": 2.6,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "517088600",
+        "716617122",
+        "176573740",
+        "893661981",
+        "410699522",
+        "362261931",
+        "807391752"
+      ]
+    },
+    {
       "name": "Saint Eloi, une marque Intermarché Lentilles préparées",
       "packaging": "la boite de 530 g net égoutté",
       "timesOrdered": 7,
@@ -1080,31 +1154,31 @@
       ]
     },
     {
-      "name": "Chabrior, une marque Intermarché Pains à burgers Géant",
-      "packaging": "le paquet de 4 - ...",
-      "timesOrdered": 6,
-      "totalQuantity": 6,
-      "unit": "unit",
-      "lastPrice": 0.87,
+      "name": "Le Choix du Primeur Pommes GRANNY SMITH",
+      "packaging": "en vrac – à partir de 200g environ (soit 1 pomme)",
+      "timesOrdered": 7,
+      "totalQuantity": 3.92,
+      "unit": "kg",
+      "lastPrice": 2.99,
       "lineTotals": [
-        0.89,
-        0.89,
-        0.89,
-        0.87,
-        0.87,
-        0.87
+        1.79,
+        2.07,
+        2.15,
+        2.39,
+        1.41
       ],
-      "lastLineTotal": 0.87,
-      "typicalLineTotal": 0.88,
-      "timesUnavailable": 0,
+      "lastLineTotal": 1.41,
+      "typicalLineTotal": 2.07,
+      "timesUnavailable": 2,
       "nameTruncated": false,
       "orders": [
-        "926433152",
-        "276831991",
-        "207115061",
-        "716617122",
+        "039374711",
+        "741558701",
         "893661981",
-        "246195976"
+        "246195976",
+        "959185275",
+        "863727172",
+        "803518052"
       ]
     },
     {
@@ -1192,6 +1266,62 @@
       ]
     },
     {
+      "name": "Canaillou, une marque Intermarché Litière végétale agglomérante à base de bois pour animaux familiers",
+      "packaging": "le sachet de 7L",
+      "timesOrdered": 6,
+      "totalQuantity": 12,
+      "unit": "unit",
+      "lastPrice": 5.24,
+      "lineTotals": [
+        12.36,
+        12.24,
+        12.24,
+        12.24,
+        12.24,
+        10.48
+      ],
+      "lastLineTotal": 10.48,
+      "typicalLineTotal": 12.24,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "773767057",
+        "741558701",
+        "246195976",
+        "959185275",
+        "863727172",
+        "807391752"
+      ]
+    },
+    {
+      "name": "Fiorini, une marque Intermarché Pâtes farfalles",
+      "packaging": "le paquet de 1 kg",
+      "timesOrdered": 6,
+      "totalQuantity": 7,
+      "unit": "unit",
+      "lastPrice": 1.27,
+      "lineTotals": [
+        1.3,
+        1.23,
+        1.23,
+        2.54,
+        1.27,
+        1.27
+      ],
+      "lastLineTotal": 1.27,
+      "typicalLineTotal": 1.27,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "773767057",
+        "517088600",
+        "716617122",
+        "860136286",
+        "091373279",
+        "803518052"
+      ]
+    },
+    {
       "name": "Ultima croquettes pour chat stérilisé adulte poulet",
       "packaging": "le sac de 1,5 kg",
       "timesOrdered": 6,
@@ -1244,34 +1374,6 @@
         "893661981",
         "410699522",
         "246195976"
-      ]
-    },
-    {
-      "name": "Saint Eloi, une marque Intermarché Haricots rouges",
-      "packaging": "la boite de 500g net égoutté",
-      "timesOrdered": 6,
-      "totalQuantity": 13,
-      "unit": "unit",
-      "lastPrice": 1.37,
-      "lineTotals": [
-        2.74,
-        2.74,
-        1.68,
-        2.6,
-        3.36,
-        1.37
-      ],
-      "lastLineTotal": 1.37,
-      "typicalLineTotal": 2.67,
-      "timesUnavailable": 0,
-      "nameTruncated": false,
-      "orders": [
-        "517088600",
-        "716617122",
-        "176573740",
-        "893661981",
-        "410699522",
-        "362261931"
       ]
     },
     {
@@ -1328,32 +1430,6 @@
         "410699522",
         "246195976",
         "959185275"
-      ]
-    },
-    {
-      "name": "Le Choix du Primeur Pommes GRANNY SMITH",
-      "packaging": "en vrac – à partir de 200g environ (soit 1 pomme)",
-      "timesOrdered": 6,
-      "totalQuantity": 3.45,
-      "unit": "kg",
-      "lastPrice": 3.99,
-      "lineTotals": [
-        1.79,
-        2.07,
-        2.15,
-        2.39
-      ],
-      "lastLineTotal": 2.39,
-      "typicalLineTotal": 2.11,
-      "timesUnavailable": 2,
-      "nameTruncated": false,
-      "orders": [
-        "039374711",
-        "741558701",
-        "893661981",
-        "246195976",
-        "959185275",
-        "863727172"
       ]
     },
     {
@@ -1437,58 +1513,6 @@
       ]
     },
     {
-      "name": "Canaillou, une marque Intermarché Litière végétale agglomérante à base de bois pour animaux familiers",
-      "packaging": "le sachet de 7L",
-      "timesOrdered": 5,
-      "totalQuantity": 10,
-      "unit": "unit",
-      "lastPrice": 6.12,
-      "lineTotals": [
-        12.36,
-        12.24,
-        12.24,
-        12.24,
-        12.24
-      ],
-      "lastLineTotal": 12.24,
-      "typicalLineTotal": 12.24,
-      "timesUnavailable": 0,
-      "nameTruncated": false,
-      "orders": [
-        "773767057",
-        "741558701",
-        "246195976",
-        "959185275",
-        "863727172"
-      ]
-    },
-    {
-      "name": "Fiorini, une marque Intermarché Pâtes farfalles",
-      "packaging": "le paquet de 1 kg",
-      "timesOrdered": 5,
-      "totalQuantity": 6,
-      "unit": "unit",
-      "lastPrice": 1.27,
-      "lineTotals": [
-        1.3,
-        1.23,
-        1.23,
-        2.54,
-        1.27
-      ],
-      "lastLineTotal": 1.27,
-      "typicalLineTotal": 1.27,
-      "timesUnavailable": 0,
-      "nameTruncated": false,
-      "orders": [
-        "773767057",
-        "517088600",
-        "716617122",
-        "860136286",
-        "091373279"
-      ]
-    },
-    {
       "name": "Suzi Wan Vermicelles de riz",
       "packaging": "La boite de 250g",
       "timesOrdered": 5,
@@ -1538,6 +1562,32 @@
         "176573740",
         "893661981",
         "819539390"
+      ]
+    },
+    {
+      "name": "Petit prix Tomates cerises allongées",
+      "packaging": "la boite de 250 g",
+      "timesOrdered": 5,
+      "totalQuantity": 7,
+      "unit": "unit",
+      "lastPrice": 0.99,
+      "lineTotals": [
+        0.99,
+        1.98,
+        1.98,
+        0.99,
+        0.99
+      ],
+      "lastLineTotal": 0.99,
+      "typicalLineTotal": 0.99,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "410699522",
+        "860136286",
+        "091373279",
+        "819539390",
+        "803518052"
       ]
     },
     {
@@ -1781,6 +1831,30 @@
       ]
     },
     {
+      "name": "Le Choix du Primeur Courgettes LONGUES",
+      "packaging": "en vrac - à parti...",
+      "timesOrdered": 4,
+      "totalQuantity": 2.48,
+      "unit": "kg",
+      "lastPrice": 3.19,
+      "lineTotals": [
+        1.79,
+        1.55,
+        2.39,
+        2.04
+      ],
+      "lastLineTotal": 2.04,
+      "typicalLineTotal": 1.92,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "543905473",
+        "773767057",
+        "819539390",
+        "803518052"
+      ]
+    },
+    {
       "name": "Petit prix Courgettes",
       "packaging": "le filet de 1 kg",
       "timesOrdered": 4,
@@ -1996,30 +2070,6 @@
       ]
     },
     {
-      "name": "Petit prix Tomates cerises allongées",
-      "packaging": "la boite de 250 g",
-      "timesOrdered": 4,
-      "totalQuantity": 6,
-      "unit": "unit",
-      "lastPrice": 0.99,
-      "lineTotals": [
-        0.99,
-        1.98,
-        1.98,
-        0.99
-      ],
-      "lastLineTotal": 0.99,
-      "typicalLineTotal": 1.48,
-      "timesUnavailable": 0,
-      "nameTruncated": false,
-      "orders": [
-        "410699522",
-        "860136286",
-        "091373279",
-        "819539390"
-      ]
-    },
-    {
       "name": "Saint Eloi, une marque Intermarché Pois chiches français",
       "packaging": "la boîte de 530 g net égoutté",
       "timesOrdered": 4,
@@ -2200,28 +2250,6 @@
       ]
     },
     {
-      "name": "Le Choix du Primeur Courgettes LONGUES",
-      "packaging": "en vrac - à parti...",
-      "timesOrdered": 3,
-      "totalQuantity": 1.8399999999999999,
-      "unit": "kg",
-      "lastPrice": 3.99,
-      "lineTotals": [
-        1.79,
-        1.55,
-        2.39
-      ],
-      "lastLineTotal": 2.39,
-      "typicalLineTotal": 1.79,
-      "timesUnavailable": 0,
-      "nameTruncated": false,
-      "orders": [
-        "543905473",
-        "773767057",
-        "819539390"
-      ]
-    },
-    {
       "name": "Plukon Pilons de poulet",
       "packaging": "la barquette de 1kg",
       "timesOrdered": 3,
@@ -2397,6 +2425,50 @@
       ]
     },
     {
+      "name": "Volaé, une marque Intermarché Escalopes de dinde extra fines x2",
+      "packaging": "la barquette de 240 gr environ",
+      "timesOrdered": 3,
+      "totalQuantity": 0.818,
+      "unit": "kg",
+      "lastPrice": 15.69,
+      "lineTotals": [
+        4.32,
+        4.42,
+        3.84
+      ],
+      "lastLineTotal": 3.84,
+      "typicalLineTotal": 4.32,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "145148438",
+        "362261931",
+        "807391752"
+      ]
+    },
+    {
+      "name": "Jean Rozé, une marque Intermarché Côtes de PORC",
+      "packaging": "les 4 pièces de 140g - 560 g",
+      "timesOrdered": 3,
+      "totalQuantity": 3,
+      "unit": "unit",
+      "lastPrice": 4.99,
+      "lineTotals": [
+        4.79,
+        4.79,
+        4.99
+      ],
+      "lastLineTotal": 4.99,
+      "typicalLineTotal": 4.79,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "877243131",
+        "880248879",
+        "803518052"
+      ]
+    },
+    {
       "name": "Chabrior Bio, une... Flocons d'avoine ...",
       "packaging": "le paquet de 900g",
       "timesOrdered": 2,
@@ -2494,26 +2566,6 @@
       "orders": [
         "926433152",
         "207115061"
-      ]
-    },
-    {
-      "name": "L'Or Capsules de café compatibles Nespresso Decaffeinato Intensité 6",
-      "packaging": "La boite de 50 ca...",
-      "timesOrdered": 2,
-      "totalQuantity": 2,
-      "unit": "unit",
-      "lastPrice": 9.39,
-      "lineTotals": [
-        17.64,
-        9.39
-      ],
-      "lastLineTotal": 9.39,
-      "typicalLineTotal": 13.52,
-      "timesUnavailable": 0,
-      "nameTruncated": false,
-      "orders": [
-        "926433152",
-        "819539390"
       ]
     },
     {
@@ -3215,6 +3267,26 @@
       ]
     },
     {
+      "name": "Saint Eloi, une marque Intermarché Roquette prête à l'emploi déjà lavée",
+      "packaging": "le sachet de 125 g",
+      "timesOrdered": 2,
+      "totalQuantity": 2,
+      "unit": "unit",
+      "lastPrice": 1.54,
+      "lineTotals": [
+        1.54,
+        1.54
+      ],
+      "lastLineTotal": 1.54,
+      "typicalLineTotal": 1.54,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "091373279",
+        "803518052"
+      ]
+    },
+    {
       "name": "Boursin Fromage à tartiner ail & fines herbes",
       "packaging": "la boite de 250 g",
       "timesOrdered": 2,
@@ -3232,6 +3304,26 @@
       "orders": [
         "091373279",
         "362261931"
+      ]
+    },
+    {
+      "name": "Volaé, une marque Intermarché Cuisse de poulet jaune x4",
+      "packaging": "la barquette d'1.05 kg environ",
+      "timesOrdered": 2,
+      "totalQuantity": 2.189,
+      "unit": "kg",
+      "lastPrice": 5.65,
+      "lineTotals": [
+        5.23,
+        6.44
+      ],
+      "lastLineTotal": 6.44,
+      "typicalLineTotal": 5.84,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "091373279",
+        "803518052"
       ]
     },
     {
@@ -3275,26 +3367,6 @@
       ]
     },
     {
-      "name": "Volaé, une marque Intermarché Escalopes de dinde extra fines x2",
-      "packaging": "la barquette de 240 gr environ",
-      "timesOrdered": 2,
-      "totalQuantity": 0.573,
-      "unit": "kg",
-      "lastPrice": 15.25,
-      "lineTotals": [
-        4.32,
-        4.42
-      ],
-      "lastLineTotal": 4.42,
-      "typicalLineTotal": 4.37,
-      "timesUnavailable": 0,
-      "nameTruncated": false,
-      "orders": [
-        "145148438",
-        "362261931"
-      ]
-    },
-    {
       "name": "La Nouvelle Agriculture Aiguillette de poulet",
       "packaging": "La barquette de 6 - 220g environ",
       "timesOrdered": 2,
@@ -3312,26 +3384,6 @@
       "orders": [
         "145148438",
         "362261931"
-      ]
-    },
-    {
-      "name": "Jean Rozé, une marque Intermarché Côtes de PORC",
-      "packaging": "les 4 pièces de 140g - 560 g",
-      "timesOrdered": 2,
-      "totalQuantity": 2,
-      "unit": "unit",
-      "lastPrice": 4.79,
-      "lineTotals": [
-        4.79,
-        4.79
-      ],
-      "lastLineTotal": 4.79,
-      "typicalLineTotal": 4.79,
-      "timesUnavailable": 0,
-      "nameTruncated": false,
-      "orders": [
-        "877243131",
-        "880248879"
       ]
     },
     {
@@ -3375,6 +3427,26 @@
       ]
     },
     {
+      "name": "Volaé, une marque Intermarché Filets de poulet blanc x6",
+      "packaging": "la barquette de 1 kg environ",
+      "timesOrdered": 2,
+      "totalQuantity": 1.903,
+      "unit": "kg",
+      "lastPrice": 12.55,
+      "lineTotals": [
+        9.62,
+        13.69
+      ],
+      "lastLineTotal": 13.69,
+      "typicalLineTotal": 11.65,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "880248879",
+        "807391752"
+      ]
+    },
+    {
       "name": "Alpro Boisson végétale ...",
       "packaging": "la brique de 1l",
       "timesOrdered": 1,
@@ -3404,6 +3476,24 @@
       ],
       "lastLineTotal": 4.38,
       "typicalLineTotal": 4.38,
+      "timesUnavailable": 0,
+      "nameTruncated": true,
+      "orders": [
+        "926433152"
+      ]
+    },
+    {
+      "name": "L'Or Capsules de café ...",
+      "packaging": "La boite de 50 ca...",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 17.64,
+      "lineTotals": [
+        17.64
+      ],
+      "lastLineTotal": 17.64,
+      "typicalLineTotal": 17.64,
       "timesUnavailable": 0,
       "nameTruncated": true,
       "orders": [
@@ -4629,24 +4719,6 @@
       ]
     },
     {
-      "name": "Saint Eloi, une marque Intermarché Roquette prête à l'emploi déjà lavée",
-      "packaging": "le sachet de 125 g",
-      "timesOrdered": 1,
-      "totalQuantity": 1,
-      "unit": "unit",
-      "lastPrice": 1.54,
-      "lineTotals": [
-        1.54
-      ],
-      "lastLineTotal": 1.54,
-      "typicalLineTotal": 1.54,
-      "timesUnavailable": 0,
-      "nameTruncated": false,
-      "orders": [
-        "091373279"
-      ]
-    },
-    {
       "name": "Ajinomoto Oyaki Bun à la japonaise sucré-salé au bœuf cuisiné dans une sauce soja",
       "packaging": "Le sachet de 240g",
       "timesOrdered": 1,
@@ -4657,24 +4729,6 @@
       "lastLineTotal": null,
       "typicalLineTotal": null,
       "timesUnavailable": 1,
-      "nameTruncated": false,
-      "orders": [
-        "091373279"
-      ]
-    },
-    {
-      "name": "Volaé, une marque Intermarché Cuisse de poulet jaune x4",
-      "packaging": "la barquette d'1.05 kg environ",
-      "timesOrdered": 1,
-      "totalQuantity": 1.049,
-      "unit": "kg",
-      "lastPrice": 4.99,
-      "lineTotals": [
-        5.23
-      ],
-      "lastLineTotal": 5.23,
-      "typicalLineTotal": 5.23,
-      "timesUnavailable": 0,
       "nameTruncated": false,
       "orders": [
         "091373279"
@@ -5057,6 +5111,24 @@
       ]
     },
     {
+      "name": "L'Or Capsules de café compatibles Nespresso Decaffeinato Intensité 6",
+      "packaging": "La boite de 30 capsules - 156g",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 9.39,
+      "lineTotals": [
+        9.39
+      ],
+      "lastLineTotal": 9.39,
+      "typicalLineTotal": 9.39,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "819539390"
+      ]
+    },
+    {
       "name": "Itinéraire des Saveurs, une marque Intermarché Saveur d'Italie - Pancetta",
       "packaging": "la barquette de 10 tranches - 100 g",
       "timesOrdered": 1,
@@ -5289,21 +5361,435 @@
       ]
     },
     {
-      "name": "Volaé, une marque Intermarché Filets de poulet blanc x6",
-      "packaging": "la barquette de 1 kg environ",
+      "name": "Jean Rozé, une marque Intermarché Viande hachée vrac pur BŒUF 20% MG",
+      "packaging": "la barquette de 600 g",
       "timesOrdered": 1,
-      "totalQuantity": 0.812,
-      "unit": "kg",
-      "lastPrice": 11.85,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 8.7,
       "lineTotals": [
-        9.62
+        8.7
       ],
-      "lastLineTotal": 9.62,
-      "typicalLineTotal": 9.62,
+      "lastLineTotal": 8.7,
+      "typicalLineTotal": 8.7,
       "timesUnavailable": 0,
       "nameTruncated": false,
       "orders": [
-        "880248879"
+        "807391752"
+      ]
+    },
+    {
+      "name": "Itinéraire des Saveurs, une marque Intermarché Mortadella Bologna IGP",
+      "packaging": "la barquette de 120g",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 1.8,
+      "lineTotals": [
+        1.8
+      ],
+      "lastLineTotal": 1.8,
+      "typicalLineTotal": 1.8,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "807391752"
+      ]
+    },
+    {
+      "name": "Florette Baby Carrots, prêtes à croquer",
+      "packaging": "le sachet de 250 gr environ",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 2.34,
+      "lineTotals": [
+        2.34
+      ],
+      "lastLineTotal": 2.34,
+      "typicalLineTotal": 2.34,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "807391752"
+      ]
+    },
+    {
+      "name": "Lotus Papier toilette Ultra Doux avec Aqua Tube",
+      "packaging": "le paquet de 6 rouleaux",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 3.56,
+      "lineTotals": [
+        3.56
+      ],
+      "lastLineTotal": 3.56,
+      "typicalLineTotal": 3.56,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "807391752"
+      ]
+    },
+    {
+      "name": "Terroirs, une marque Intermarché Côtes de porc sans os à griller",
+      "packaging": "la barquette de 4 - 400g",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 2.99,
+      "lineTotals": [
+        2.99
+      ],
+      "lastLineTotal": 2.99,
+      "typicalLineTotal": 2.99,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "807391752"
+      ]
+    },
+    {
+      "name": "Saint Eloi, une marque Intermarché Mâche salade prête à l'emploi",
+      "packaging": "le sachet de 200 g",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 1.56,
+      "lineTotals": [
+        1.56
+      ],
+      "lastLineTotal": 1.56,
+      "typicalLineTotal": 1.56,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "807391752"
+      ]
+    },
+    {
+      "name": "Raynal et Roquelaure Lentilles cuisinées à l'Auvergnate",
+      "packaging": "Le plat familial de 820g",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 2.12,
+      "lineTotals": [
+        2.12
+      ],
+      "lastLineTotal": 2.12,
+      "typicalLineTotal": 2.12,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "807391752"
+      ]
+    },
+    {
+      "name": "Ultima croquettes pour chat stérilisé adulte saumon",
+      "packaging": "le sac de 3kg",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 12.47,
+      "lineTotals": [
+        12.47
+      ],
+      "lastLineTotal": 12.47,
+      "typicalLineTotal": 12.47,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "807391752"
+      ]
+    },
+    {
+      "name": "Le Choix du Primeur Laitue ICEBERG",
+      "packaging": "vendu à la pièce, filmée",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 0.99,
+      "lineTotals": [
+        0.99
+      ],
+      "lastLineTotal": 0.99,
+      "typicalLineTotal": 0.99,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "807391752"
+      ]
+    },
+    {
+      "name": "Galzin La Millavoise",
+      "packaging": "le baguette de 250 g",
+      "timesOrdered": 1,
+      "totalQuantity": 2,
+      "unit": "unit",
+      "lastPrice": 1.09,
+      "lineTotals": [
+        2.18
+      ],
+      "lastLineTotal": 2.18,
+      "typicalLineTotal": 2.18,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "807391752"
+      ]
+    },
+    {
+      "name": "Ducros Ail semoule",
+      "packaging": "le flacon de 335g",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 8.86,
+      "lineTotals": [
+        8.86
+      ],
+      "lastLineTotal": 8.86,
+      "typicalLineTotal": 8.86,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "803518052"
+      ]
+    },
+    {
+      "name": "Apta, une marque Intermarché Lessive Duo Doses 2 en 1 Explosion florale",
+      "packaging": "les 20 doses de 21ml - 420ml",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 4.78,
+      "lineTotals": [
+        4.78
+      ],
+      "lastLineTotal": 4.78,
+      "typicalLineTotal": 4.78,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "803518052"
+      ]
+    },
+    {
+      "name": "Fiorini, une marque Intermarché Pâtes alimentaires pipe rigate de qualité supérieure",
+      "packaging": "le sachet de 500 g",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 0.97,
+      "lineTotals": [
+        0.97
+      ],
+      "lastLineTotal": 0.97,
+      "typicalLineTotal": 0.97,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "803518052"
+      ]
+    },
+    {
+      "name": "Saint Eloi, une marque Intermarché Mâche",
+      "packaging": "le sachet de 200 g",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 1.56,
+      "lineTotals": [
+        1.56
+      ],
+      "lastLineTotal": 1.56,
+      "typicalLineTotal": 1.56,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "803518052"
+      ]
+    },
+    {
+      "name": "Intermarché Pavés de saumon BIO",
+      "packaging": "la barquette de 2 - 250 g",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 9.99,
+      "lineTotals": [
+        9.99
+      ],
+      "lastLineTotal": 9.99,
+      "typicalLineTotal": 9.99,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "803518052"
+      ]
+    },
+    {
+      "name": "Bjorg Boisson végétale riz amande BIO",
+      "packaging": "la brique de 1l",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 2.83,
+      "lineTotals": [
+        2.83
+      ],
+      "lastLineTotal": 2.83,
+      "typicalLineTotal": 2.83,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "803518052"
+      ]
+    },
+    {
+      "name": "Petit prix Bananes",
+      "packaging": "les 5 bananes",
+      "timesOrdered": 1,
+      "totalQuantity": 3,
+      "unit": "unit",
+      "lastPrice": 0.99,
+      "lineTotals": [
+        2.97
+      ],
+      "lastLineTotal": 2.97,
+      "typicalLineTotal": 2.97,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "803518052"
+      ]
+    },
+    {
+      "name": "Saint Eloi, une marque Intermarché Riz long grain de qualité supérieure naturellement parfumé, origine Thaïlande",
+      "packaging": "le paquet de 500g",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 1.89,
+      "lineTotals": [
+        1.89
+      ],
+      "lastLineTotal": 1.89,
+      "typicalLineTotal": 1.89,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "803518052"
+      ]
+    },
+    {
+      "name": "Terroirs, une marque Intermarché Pomme de terre de vapeur blonde",
+      "packaging": "le filet de 2,5 kg",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 3.99,
+      "lineTotals": [
+        3.99
+      ],
+      "lastLineTotal": 3.99,
+      "typicalLineTotal": 3.99,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "803518052"
+      ]
+    },
+    {
+      "name": "Monique Ranou, une marque Intermarché Lardons fumés de qualité supérieure",
+      "packaging": "la barquette de 400 g (2 x 200 g)",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 3.39,
+      "lineTotals": [
+        3.39
+      ],
+      "lastLineTotal": 3.39,
+      "typicalLineTotal": 3.39,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "803518052"
+      ]
+    },
+    {
+      "name": "Petit prix Ail BLANC",
+      "packaging": "le filet de 250 g",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 1.99,
+      "lineTotals": [
+        1.99
+      ],
+      "lastLineTotal": 1.99,
+      "typicalLineTotal": 1.99,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "803518052"
+      ]
+    },
+    {
+      "name": "Le Choix du Primeur Poivrons TRICOLORES",
+      "packaging": "le sachet de 500g environ",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 2.69,
+      "lineTotals": [
+        2.69
+      ],
+      "lastLineTotal": 2.69,
+      "typicalLineTotal": 2.69,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "803518052"
+      ]
+    },
+    {
+      "name": "L'Or Capsules de café compatibles Nespresso Supremo Intensité 10",
+      "packaging": "La boite de 50 capsules - 260g",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 15.73,
+      "lineTotals": [
+        15.73
+      ],
+      "lastLineTotal": 15.73,
+      "typicalLineTotal": 15.73,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "803518052"
+      ]
+    },
+    {
+      "name": "L'Or Capsules de café compatibles Nespresso Lungo Profondo Decaffeinato Intensité 8",
+      "packaging": "La boite de 10 capsules - 52g",
+      "timesOrdered": 1,
+      "totalQuantity": 1,
+      "unit": "unit",
+      "lastPrice": 3.74,
+      "lineTotals": [
+        3.74
+      ],
+      "lastLineTotal": 3.74,
+      "typicalLineTotal": 3.74,
+      "timesUnavailable": 0,
+      "nameTruncated": false,
+      "orders": [
+        "803518052"
       ]
     }
   ],
@@ -12917,6 +13403,460 @@
         }
       ],
       "total": 82
+    },
+    {
+      "orderNumber": "807391752",
+      "store": "Méré",
+      "date": {
+        "year": 2026,
+        "day": 4,
+        "month": 12
+      },
+      "items": [
+        {
+          "name": "Jean Rozé, une marque Intermarché Viande hachée vrac pur BŒUF 20% MG",
+          "truncated": false,
+          "packaging": "la barquette de 600 g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 8.7,
+          "lineTotal": 8.7,
+          "unavailable": false
+        },
+        {
+          "name": "Chabrior, une marque Intermarché Pains à burgers Géant",
+          "truncated": false,
+          "packaging": "le paquet de 4 - 330 g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 0.91,
+          "lineTotal": 0.91,
+          "unavailable": false
+        },
+        {
+          "name": "Itinéraire des Saveurs, une marque Intermarché Mortadella Bologna IGP",
+          "truncated": false,
+          "packaging": "la barquette de 120g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 1.8,
+          "lineTotal": 1.8,
+          "unavailable": false
+        },
+        {
+          "name": "Florette Baby Carrots, prêtes à croquer",
+          "truncated": false,
+          "packaging": "le sachet de 250 gr environ",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 2.34,
+          "lineTotal": 2.34,
+          "unavailable": false
+        },
+        {
+          "name": "Lotus Papier toilette Ultra Doux avec Aqua Tube",
+          "truncated": false,
+          "packaging": "le paquet de 6 rouleaux",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 3.56,
+          "lineTotal": 3.56,
+          "unavailable": false
+        },
+        {
+          "name": "Le Choix du Primeur Oignons JAUNES",
+          "truncated": false,
+          "packaging": "en vrac - à partir de 150g environ (soit 1 oignon)",
+          "quantity": 0.324,
+          "unit": "kg",
+          "unitPrice": 2.99,
+          "lineTotal": 0.97,
+          "unavailable": false
+        },
+        {
+          "name": "Terroirs, une marque Intermarché Côtes de porc sans os à griller",
+          "truncated": false,
+          "packaging": "la barquette de 4 - 400g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 2.99,
+          "lineTotal": 2.99,
+          "unavailable": false
+        },
+        {
+          "name": "Saint Eloi, une marque Intermarché Mâche salade prête à l'emploi",
+          "truncated": false,
+          "packaging": "le sachet de 200 g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 1.56,
+          "lineTotal": 1.56,
+          "unavailable": false
+        },
+        {
+          "name": "Raynal et Roquelaure Lentilles cuisinées à l'Auvergnate",
+          "truncated": false,
+          "packaging": "Le plat familial de 820g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 2.12,
+          "lineTotal": 2.12,
+          "unavailable": false
+        },
+        {
+          "name": "Ultima croquettes pour chat stérilisé adulte saumon",
+          "truncated": false,
+          "packaging": "le sac de 3kg",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 12.47,
+          "lineTotal": 12.47,
+          "unavailable": false
+        },
+        {
+          "name": "Le Choix du Primeur Poivron ROUGE",
+          "truncated": false,
+          "packaging": "en vrac - à partir de 200g (soit 1 poivron)",
+          "quantity": 0.346,
+          "unit": "kg",
+          "unitPrice": 5.19,
+          "lineTotal": 1.8,
+          "unavailable": false
+        },
+        {
+          "name": "Canaillou, une marque Intermarché Litière végétale agglomérante à base de bois pour animaux familiers",
+          "truncated": false,
+          "packaging": "le sachet de 7L",
+          "quantity": 2,
+          "unit": "unit",
+          "unitPrice": 5.24,
+          "lineTotal": 10.48,
+          "unavailable": false
+        },
+        {
+          "name": "Saint Eloi, une marque Intermarché Haricots rouges",
+          "truncated": false,
+          "packaging": "la boite de 500g net égoutté",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 1.39,
+          "lineTotal": 1.39,
+          "unavailable": false
+        },
+        {
+          "name": "Le Choix du Primeur Laitue ICEBERG",
+          "truncated": false,
+          "packaging": "vendu à la pièce, filmée",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 0.99,
+          "lineTotal": 0.99,
+          "unavailable": false
+        },
+        {
+          "name": "Jean Rozé, une marque Intermarché Chipolata supérieure aux herbes",
+          "truncated": false,
+          "packaging": "Les 6 pièces de 55g - 330 g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 3.3,
+          "lineTotal": 3.3,
+          "unavailable": false
+        },
+        {
+          "name": "Galzin La Millavoise",
+          "truncated": false,
+          "packaging": "le baguette de 250 g",
+          "quantity": 2,
+          "unit": "unit",
+          "unitPrice": 1.09,
+          "lineTotal": 2.18,
+          "unavailable": false
+        },
+        {
+          "name": "Volaé, une marque Intermarché Filets de poulet blanc x6",
+          "truncated": false,
+          "packaging": "la barquette de 1 kg environ",
+          "quantity": 1.091,
+          "unit": "kg",
+          "unitPrice": 12.55,
+          "lineTotal": 13.69,
+          "unavailable": false
+        },
+        {
+          "name": "Volaé, une marque Intermarché Escalopes de dinde extra fines x2",
+          "truncated": false,
+          "packaging": "la barquette de 240 gr environ",
+          "quantity": 0.245,
+          "unit": "kg",
+          "unitPrice": 15.69,
+          "lineTotal": 3.84,
+          "unavailable": false
+        }
+      ],
+      "total": 75.09
+    },
+    {
+      "orderNumber": "803518052",
+      "store": "Méré",
+      "date": {
+        "year": 2026,
+        "day": 11,
+        "month": 12
+      },
+      "items": [
+        {
+          "name": "Ducros Ail semoule",
+          "truncated": false,
+          "packaging": "le flacon de 335g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 8.86,
+          "lineTotal": 8.86,
+          "unavailable": false
+        },
+        {
+          "name": "Apta, une marque Intermarché Lessive Duo Doses 2 en 1 Explosion florale",
+          "truncated": false,
+          "packaging": "les 20 doses de 21ml - 420ml",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 4.78,
+          "lineTotal": 4.78,
+          "unavailable": false
+        },
+        {
+          "name": "Fiorini, une marque Intermarché Pâtes alimentaires pipe rigate de qualité supérieure",
+          "truncated": false,
+          "packaging": "le sachet de 500 g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 0.97,
+          "lineTotal": 0.97,
+          "unavailable": false
+        },
+        {
+          "name": "Le Choix du Primeur Pommes GRANNY SMITH",
+          "truncated": false,
+          "packaging": "en vrac – à partir de 200g environ (soit 1 pomme)",
+          "quantity": 0.47,
+          "unit": "kg",
+          "unitPrice": 2.99,
+          "lineTotal": 1.41,
+          "unavailable": false
+        },
+        {
+          "name": "Petit prix Tomates cerises allongées",
+          "truncated": false,
+          "packaging": "la boite de 250 g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 0.99,
+          "lineTotal": 0.99,
+          "unavailable": false
+        },
+        {
+          "name": "Saint Eloi, une marque Intermarché Roquette prête à l'emploi déjà lavée",
+          "truncated": false,
+          "packaging": "le sachet de 125 g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 1.54,
+          "lineTotal": 1.54,
+          "unavailable": false
+        },
+        {
+          "name": "Saint Eloi, une marque Intermarché Mâche",
+          "truncated": false,
+          "packaging": "le sachet de 200 g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 1.56,
+          "lineTotal": 1.56,
+          "unavailable": false
+        },
+        {
+          "name": "Le Choix du Primeur Brocolis",
+          "truncated": false,
+          "packaging": "en vrac - à partir de 500 gr (soit 1 bouquet)",
+          "quantity": 1.1,
+          "unit": "kg",
+          "unitPrice": 4.99,
+          "lineTotal": 5.49,
+          "unavailable": false
+        },
+        {
+          "name": "Le Choix du Primeur Oignons JAUNES",
+          "truncated": false,
+          "packaging": "en vrac - à partir de 150g environ (soit 1 oignon)",
+          "quantity": 0.235,
+          "unit": "kg",
+          "unitPrice": 2.99,
+          "lineTotal": 0.7,
+          "unavailable": false
+        },
+        {
+          "name": "Intermarché Pavés de saumon BIO",
+          "truncated": false,
+          "packaging": "la barquette de 2 - 250 g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 9.99,
+          "lineTotal": 9.99,
+          "unavailable": false
+        },
+        {
+          "name": "Bjorg Boisson végétale riz amande BIO",
+          "truncated": false,
+          "packaging": "la brique de 1l",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 2.83,
+          "lineTotal": 2.83,
+          "unavailable": false
+        },
+        {
+          "name": "Le Choix du Primeur Concombre",
+          "truncated": false,
+          "packaging": "vendu à la pièce",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 1.45,
+          "lineTotal": 1.45,
+          "unavailable": false
+        },
+        {
+          "name": "Petit prix Bananes",
+          "truncated": false,
+          "packaging": "les 5 bananes",
+          "quantity": 3,
+          "unit": "unit",
+          "unitPrice": 0.99,
+          "lineTotal": 2.97,
+          "unavailable": false
+        },
+        {
+          "name": "Saint Eloi, une marque Intermarché Riz long grain de qualité supérieure naturellement parfumé, origine Thaïlande",
+          "truncated": false,
+          "packaging": "le paquet de 500g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 1.89,
+          "lineTotal": 1.89,
+          "unavailable": false
+        },
+        {
+          "name": "Fiorini, une marque Intermarché Pâtes farfalles",
+          "truncated": false,
+          "packaging": "le paquet de 1 kg",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 1.27,
+          "lineTotal": 1.27,
+          "unavailable": false
+        },
+        {
+          "name": "Terroirs, une marque Intermarché Pomme de terre de vapeur blonde",
+          "truncated": false,
+          "packaging": "le filet de 2,5 kg",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 3.99,
+          "lineTotal": 3.99,
+          "unavailable": false
+        },
+        {
+          "name": "Le Choix du Primeur Courgettes LONGUES",
+          "truncated": false,
+          "packaging": "en vrac - à partir de 300 gr (soit 1 courgette)",
+          "quantity": 0.64,
+          "unit": "kg",
+          "unitPrice": 3.19,
+          "lineTotal": 2.04,
+          "unavailable": false
+        },
+        {
+          "name": "Monique Ranou, une marque Intermarché Lardons fumés de qualité supérieure",
+          "truncated": false,
+          "packaging": "la barquette de 400 g (2 x 200 g)",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 3.39,
+          "lineTotal": 3.39,
+          "unavailable": false
+        },
+        {
+          "name": "Petit prix Ail BLANC",
+          "truncated": false,
+          "packaging": "le filet de 250 g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 1.99,
+          "lineTotal": 1.99,
+          "unavailable": false
+        },
+        {
+          "name": "Le Choix du Primeur Poivrons TRICOLORES",
+          "truncated": false,
+          "packaging": "le sachet de 500g environ",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 2.69,
+          "lineTotal": 2.69,
+          "unavailable": false
+        },
+        {
+          "name": "L'Or Capsules de café compatibles Nespresso Supremo Intensité 10",
+          "truncated": false,
+          "packaging": "La boite de 50 capsules - 260g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 15.73,
+          "lineTotal": 15.73,
+          "unavailable": false
+        },
+        {
+          "name": "Jean Rozé, une marque Intermarché Côtes de PORC",
+          "truncated": false,
+          "packaging": "les 4 pièces de 140g - 560 g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 4.99,
+          "lineTotal": 4.99,
+          "unavailable": false
+        },
+        {
+          "name": "L'Or Capsules de café compatibles Nespresso Lungo Profondo Decaffeinato Intensité 8",
+          "truncated": false,
+          "packaging": "La boite de 10 capsules - 52g",
+          "quantity": 1,
+          "unit": "unit",
+          "unitPrice": 3.74,
+          "lineTotal": 3.74,
+          "unavailable": false
+        },
+        {
+          "name": "Volaé, une marque Intermarché Cuisse de poulet jaune x4",
+          "truncated": false,
+          "packaging": "la barquette d'1.05 kg environ",
+          "quantity": 1.14,
+          "unit": "kg",
+          "unitPrice": 5.65,
+          "lineTotal": 6.44,
+          "unavailable": false
+        },
+        {
+          "name": "Fermiers de Loué Aiguillettes de poulet jaune",
+          "truncated": false,
+          "packaging": "la barquette de 6 - 200 g",
+          "quantity": 0.215,
+          "unit": "kg",
+          "unitPrice": 30.55,
+          "lineTotal": 6.57,
+          "unavailable": false
+        }
+      ],
+      "total": 98.27
     }
   ]
 }
