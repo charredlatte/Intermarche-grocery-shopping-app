@@ -1,0 +1,112 @@
+{
+  "weekOf": "2026-12-19",
+  "label": "Week of 19 December",
+  "store": "Intermarché Drive Méré",
+  "notes": [
+    "The week starts Saturday 19 December. Five dinners, Saturday to Wednesday, and five lunches, Sunday to Thursday.",
+    "The fridge is nearly empty, so nothing is assumed to be in the kitchen. Strike off anything you already have."
+  ],
+  "stillOnHand": [],
+  "meals": [
+    {
+      "id": "saturday-breakfast",
+      "day": "saturday",
+      "slot": "breakfast",
+      "recipe": "sandwich-matin"
+    },
+    {
+      "id": "saturday-dinner",
+      "day": "saturday",
+      "slot": "dinner",
+      "recipe": "donburi-teriyaki"
+    },
+    {
+      "id": "sunday-breakfast",
+      "day": "sunday",
+      "slot": "breakfast",
+      "recipe": "sandwich-matin"
+    },
+    {
+      "id": "sunday-lunch",
+      "day": "sunday",
+      "slot": "lunch",
+      "recipe": "ramen-froid-concombre"
+    },
+    {
+      "id": "sunday-dinner",
+      "day": "sunday",
+      "slot": "dinner",
+      "recipe": "curry-coco-poulet",
+      "note": "The Sunday batch cook. Keep a portion for Monday's lunch."
+    },
+    {
+      "id": "monday-breakfast",
+      "day": "monday",
+      "slot": "breakfast",
+      "recipe": "sandwich-matin"
+    },
+    {
+      "id": "monday-lunch",
+      "day": "monday",
+      "slot": "lunch",
+      "recipe": "curry-coco-poulet",
+      "leftovers": true,
+      "from": "sunday-dinner",
+      "minutesOverride": 5
+    },
+    {
+      "id": "monday-dinner",
+      "day": "monday",
+      "slot": "dinner",
+      "recipe": "aubergines-miso-soja"
+    },
+    {
+      "id": "tuesday-breakfast",
+      "day": "tuesday",
+      "slot": "breakfast",
+      "recipe": "sandwich-matin"
+    },
+    {
+      "id": "tuesday-lunch",
+      "day": "tuesday",
+      "slot": "lunch",
+      "recipe": "bun-vermicelles"
+    },
+    {
+      "id": "tuesday-dinner",
+      "day": "tuesday",
+      "slot": "dinner",
+      "recipe": "saucisses-lentilles"
+    },
+    {
+      "id": "wednesday-breakfast",
+      "day": "wednesday",
+      "slot": "breakfast",
+      "recipe": "sandwich-matin"
+    },
+    {
+      "id": "wednesday-lunch",
+      "day": "wednesday",
+      "slot": "lunch",
+      "recipe": "onigiri-oeuf"
+    },
+    {
+      "id": "wednesday-dinner",
+      "day": "wednesday",
+      "slot": "dinner",
+      "recipe": "boeuf-poivrons"
+    },
+    {
+      "id": "thursday-breakfast",
+      "day": "thursday",
+      "slot": "breakfast",
+      "recipe": "sandwich-matin"
+    },
+    {
+      "id": "thursday-lunch",
+      "day": "thursday",
+      "slot": "lunch",
+      "recipe": "salade-mache-oeuf"
+    }
+  ]
+}
